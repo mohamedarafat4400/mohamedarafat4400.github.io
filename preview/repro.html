@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>شرح التكاثر - النباتات الزهرية</title>
+<title>شرح التكاثر</title>
 <style>
   :root{color-scheme:dark}
   *{box-sizing:border-box}
@@ -12,24 +12,53 @@
   .wrap{width:100%;max-width:900px;display:flex;flex-direction:column;gap:28px}
   h1{font-size:22px;line-height:1.5;font-weight:700;margin:0;text-align:center}
   .part{display:flex;flex-direction:column;gap:10px}
-  .part h2{font-size:16px;font-weight:600;color:#9fb0c3;margin:0;text-align:center}
+  .part h2{font-size:17px;font-weight:600;color:#c9d6e4;margin:0;text-align:center}
+  .old{border-top:1px solid #23303d;padding-top:24px}
+  .old h2{font-size:15px;color:#8b949e}
+  .part.small h3{font-size:14px;font-weight:600;color:#8b949e;margin:0;text-align:center}
   video{width:100%;border-radius:14px;background:#000;display:block}
   @media (max-width:600px){h1{font-size:19px}}
 </style>
 </head>
 <body>
   <div class="wrap">
-    <h1>شرح التكاثر - النباتات الزهرية</h1>
+    <h1>شرح التكاثر</h1>
 
     <div class="part">
-      <h2>الجزء الأول - النباتات الزهرية</h2>
-      <video src="repro/repro-part1-flowering-plants-ad3e1286.mp4" controls playsinline preload="metadata" controlslist="nodownload"></video>
+      <h2>شرح التكاثر - نسخة واحدة</h2>
+      <video id="full" src="repro/repro-full-a-bb841376.mp4" controls playsinline preload="metadata" controlslist="nodownload"></video>
     </div>
 
-    <div class="part">
-      <h2>الجزء الثاني - التكاثر في الإنسان ودورة الطمث</h2>
-      <video src="repro/repro-part2-human-cycle-deafb7ce.mp4" controls playsinline preload="metadata" controlslist="nodownload"></video>
+    <div class="old">
+      <div class="part">
+        <h2>النسخة القديمة</h2>
+      </div>
+
+      <div class="part small">
+        <h3>الجزء الأول - النباتات الزهرية</h3>
+        <video src="repro/repro-part1-flowering-plants-ad3e1286.mp4" controls playsinline preload="metadata" controlslist="nodownload"></video>
+      </div>
+
+      <div class="part small">
+        <h3>الجزء الثاني - التكاثر في الإنسان ودورة الطمث</h3>
+        <video src="repro/repro-part2-human-cycle-deafb7ce.mp4" controls playsinline preload="metadata" controlslist="nodownload"></video>
+      </div>
     </div>
   </div>
+
+  <script>
+  (function () {
+    var v = document.getElementById('full');
+    var parts = ['repro/repro-full-a-bb841376.mp4', 'repro/repro-full-b-bb841376.mp4'];
+    var i = 0;
+    v.addEventListener('ended', function () {
+      if (i < parts.length - 1) {
+        i++;
+        v.src = parts[i];
+        v.play();
+      }
+    });
+  })();
+  </script>
 </body>
 </html>
