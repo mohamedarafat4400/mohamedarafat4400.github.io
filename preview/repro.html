@@ -9,14 +9,8 @@
   :root{color-scheme:dark}
   *{box-sizing:border-box}
   body{margin:0;min-height:100vh;background:#0d1117;color:#e6edf3;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;padding:24px 16px 48px;display:flex;flex-direction:column;align-items:center;gap:24px}
-  .wrap{width:100%;max-width:900px;display:flex;flex-direction:column;gap:28px}
+  .wrap{width:100%;max-width:900px;display:flex;flex-direction:column;gap:14px}
   h1{font-size:22px;line-height:1.5;font-weight:700;margin:0;text-align:center}
-  .part{display:flex;flex-direction:column;gap:10px}
-  .part h2{font-size:17px;font-weight:600;color:#c9d6e4;margin:0;text-align:center}
-  .old{border-top:1px solid #23303d;padding-top:24px}
-  .old h2{font-size:15px;color:#8b949e;margin:0 0 6px}
-  .old .part.small{margin-top:18px}
-  .part.small h3{font-size:14px;font-weight:600;color:#8b949e;margin:0;text-align:center}
   video{width:100%;border-radius:14px;background:#000;display:block}
   @media (max-width:600px){h1{font-size:19px}}
 </style>
@@ -24,33 +18,13 @@
 <body>
   <div class="wrap">
     <h1>شرح التكاثر</h1>
-
-    <div class="part">
-      <h2>شرح التكاثر - نسخة واحدة</h2>
-      <video id="full" src="repro/repro-full-a-bb841376.mp4" poster="repro/repro-poster.jpg" controls playsinline preload="metadata" controlslist="nodownload"></video>
-    </div>
-
-    <div class="old">
-      <div class="part">
-        <h2>النسخة القديمة</h2>
-      </div>
-
-      <div class="part small">
-        <h3>الجزء الأول - النباتات الزهرية</h3>
-        <video src="repro/repro-part1-flowering-plants-ad3e1286.mp4" controls playsinline preload="metadata" controlslist="nodownload"></video>
-      </div>
-
-      <div class="part small">
-        <h3>الجزء الثاني - التكاثر في الإنسان ودورة الطمث</h3>
-        <video src="repro/repro-part2-human-cycle-deafb7ce.mp4" controls playsinline preload="metadata" controlslist="nodownload"></video>
-      </div>
-    </div>
+    <video id="full" src="repro/repro-final-a-f7eb717d.mp4" poster="repro/repro-final-poster.jpg" controls playsinline preload="metadata" controlslist="nodownload"></video>
   </div>
 
   <script>
   (function () {
     var v = document.getElementById('full');
-    var parts = ['repro/repro-full-a-bb841376.mp4', 'repro/repro-full-b-bb841376.mp4'];
+    var parts = ['repro/repro-final-a-f7eb717d.mp4', 'repro/repro-final-b-f7eb717d.mp4'];
     var i = 0;
     v.addEventListener('ended', function () {
       if (i < parts.length - 1) {
