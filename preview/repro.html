@@ -27,7 +27,7 @@
 
     <div class="part">
       <h2>شرح التكاثر - نسخة واحدة</h2>
-      <video id="full" src="repro/repro-full-a-bb841376.mp4" controls playsinline preload="metadata" controlslist="nodownload"></video>
+      <video id="full" src="repro/repro-full-a-bb841376.mp4" poster="repro/repro-poster.jpg" controls playsinline preload="metadata" controlslist="nodownload"></video>
     </div>
 
     <div class="old">
@@ -52,9 +52,6 @@
     var v = document.getElementById('full');
     var parts = ['repro/repro-full-a-bb841376.mp4', 'repro/repro-full-b-bb841376.mp4'];
     var i = 0;
-    v.addEventListener('loadedmetadata', function () {
-      if (v.currentTime === 0) { v.currentTime = 0.05; }
-    });
     v.addEventListener('ended', function () {
       if (i < parts.length - 1) {
         i++;
